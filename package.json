@@ -1,0 +1,23 @@
+{
+  "name": "html-distill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "裁剪 HTML 标签、压缩 prompt 长度的纯前端工具，保证 selector / xpath 不受影响",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@codemirror/lang-html": "^6.4.9",
+    "@uiw/react-codemirror": "^4.23.7",
+    "js-beautify": "^1.15.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7"
+  }
+}
